@@ -1,0 +1,96 @@
+```
+| Title                                                       | Released | First Watched    | Last Watched     | Times |
+|-------------------------------------------------------------+----------+------------------+------------------+-------|
+| Miracle on 34th Street                                      |     1947 | [2018-11-05 Mon] | [2026-11-29 Sun] |     6 |
+| White Christmas                                             |     1954 |                  | [2022-12-15 Thu] |       |
+| Mr Magoo's Christmas Carol                                  |     1962 |                  |                  |     1 |
+| Rudolph the Red-Nosed Reindeer                              |     1964 |                  | [2025-12-10 Wed] |     8 |
+| A Charlie Brown Christmas                                   |     1965 |                  | [2018-12-22 Sat] |       |
+| How the Grinch Stole Christmas                              |     1966 |                  | [2025-12-04 Thu] |       |
+| Cricket on the Hearth                                       |     1967 |                  | [2026-12-06 Sun] |     2 |
+| The Little Drummer Boy                                      |     1968 |                  | [2024-12-24 Tue] |     3 |
+| Frosty the Snowman                                          |     1969 |                  | [2024-12-24 Tue] |     7 |
+| Santa Claus is Coming to Town                               |     1970 |                  | [2025-12-11 Thu] |     4 |
+| 'Twas the Night Before Christmas                            |     1974 |                  | [2025-12-10 Wed] |     6 |
+| A Sesame Winter Wonderland                                  |     1974 |                  | [2012-11-21 Wed] |       |
+| The Year Without a Santa Claus                              |     1974 | [2016-11-25 Fri] | [2019-12-14 Sat] |     2 |
+| Emmet Otter's Jug-Band Christmas                            |     1977 |                  | [2011-12-17 Sat] |       |
+| The Star Wars Holiday Special                               |     1978 |                  | [2026-12-05 Sat] |       |
+| Mr Krueger's Christmas                                      |     1980 |                  | [2018-12-01 Sat] |       |
+| A Christmas Story                                           |     1983 |                  | [2011-12-21 Wed] |       |
+| George Balanchine's The Nutcracker                          |     1983 |                  | [2018-12-27 Thu] |       |
+| The Best Christmas Pagent Ever                              |     1983 |                  | [2018-12-12 Wed] |       |
+| The Night They Saved Christmas                              |     1984 |                  | [2026-12-03 Thu] |       |
+| Ernest Saves Christmas                                      |     1988 |                  | [2016-12-01 Thu] |       |
+| Pee-wee's Playhouse: Christmas Special                      |     1988 |                  | [2017-12-10 Sun] |       |
+| Scrooged                                                    |     1988 |                  | [2016-12-11 Sun] |       |
+| The Story of the Other Wise Man                             |     1989 |                  | [2018-12-01 Sat] |       |
+| Frosty Returns                                              |     1992 |                  | [2018-12-24 Mon] |     3 |
+| The Muppet Christmas Carol                                  |     1992 |                  | [2018-11-18 Sun] |       |
+| The Nightmare Before Christmas                              |     1993 | [2015-11-01 Sun] | [2018-10-13 Sat] |     2 |
+| A Christmas Memory                                          |     1997 |                  | [2011-11-28 Mon] |       |
+| Mickey's Once Upon a Christmas                              |     1999 |                  | [2014-12-16 Tue] |       |
+| How the Grinch Stole Christmas                              |     2000 |                  | [2017-12-04 Mon] |       |
+| The Flight of the Reindeer (The Christmas Secret)           |     2000 |                  | [2026-12-05 Sat] |       |
+| Mickey's Magical Christmas: Snowed in at the House of Mouse |     2001 |                  | [2014-12-17 Wed] |       |
+| Elf                                                         |     2003 |                  | [2025-12-04 Thu] |     5 |
+| Love Actually                                               |     2003 |                  | [2023-12-16 Sat] |       |
+| Crazy for Christmas                                         |     2005 |                  | [2012-11-10 Sat] |       |
+| My Little Pony: A Very Minty Christmas                      |     2005 |                  | [2014-12-06 Sat] |       |
+| The Legend of Frosty the Snowman                            |     2005 |                  | [2015-11-30 Mon] |       |
+| The Madagascar Penguins in a Christmas Caper                |     2005 |                  | [2015-11-23 Mon] |       |
+| Deck the Halls                                              |     2006 |                  | [2026-11-24 Tue] |       |
+| Holiday in Handcuffs                                        |     2007 | [2011-12-12 Mon] | [2026-12-06 Sun] |     2 |
+| Holiday Baggage                                             |     2008 |                  | [2017-12-02 Sat] |       |
+| Prep and Landing                                            |     2009 |                  | [2018-12-08 Sat] |       |
+| 12 Dates of Christmas                                       |     2011 |                  | [2017-12-02 Sat] |       |
+| Dragons: Gift of the Night Fury                             |     2011 |                  | [2012-11-10 Sat] |       |
+| Merry Madagascar                                            |     2011 |                  | [2012-11-10 Sat] |       |
+| Prep and Landing: Naughty vs. Nice                          |     2011 |                  | [2018-12-08 Sat] |       |
+| Shrek the Halls                                             |     2011 |                  | [2012-11-10 Sat] |       |
+| Thomas & Friends: Merry Christmas Thomas                    |     2011 |                  | [2012-12-26 Wed] |       |
+| A Christmas Story 2                                         |     2012 | [2024-12-24 Tue] | [2024-12-25 Wed] |    12 |
+| Saving Santa                                                |     2013 |                  | [2016-12-11 Sun] |       |
+| Northpole                                                   |     2014 |                  | [2026-12-02 Wed] |       |
+| Bob's Broken Sleigh                                         |     2015 |                  | [2015-12-22 Tue] |       |
+| Keep Christmas With You                                     |     2015 |                  | [2018-12-01 Sat] |       |
+| Broadcasting Christmas                                      |     2016 |                  | [2026-12-01 Tue] |       |
+| A Christmas Prince                                          |     2017 |                  | [2024-12-21 Sat] |       |
+| Angela's Christmas                                          |     2017 |                  | [2018-12-01 Sat] |       |
+| Christmas Inheritance                                       |     2017 |                  | [2024-12-23 Mon] |       |
+| DreamWorks Home: For the Holidays                           |     2017 |                  | [2017-12-03 Sun] |       |
+| El Camino Christmas                                         |     2017 |                  | [2019-11-11 Mon] |       |
+| Trolls Holiday Special                                      |     2017 |                  | [2017-12-10 Sun] |       |
+| A Christmas Prince: The Royal Wedding                       |     2018 |                  | [2024-12-22 Sun] |       |
+| The Christmas Chronicles                                    |     2018 |                  | [2025-12-13 Sat] |       |
+| The Princess Switch                                         |     2018 |                  | [2024-12-26 Thu] |       |
+| A Christmas Prince: The Royal Baby                          |     2019 |                  | [2024-12-22 Sun] |       |
+| A Very Vintage Christmas                                    |     2019 |                  | [2025-12-13 Sat] |       |
+| Holiday in the Wild                                         |     2019 |                  | [2024-12-24 Tue] |       |
+| Klaus                                                       |     2019 |                  | [2019-11-18 Mon] |       |
+| The Knight Before Christmas                                 |     2019 |                  | [2025-12-13 Sat] |       |
+| Dolly Parton's Christmas on the Square                      |     2020 |                  | [2023-12-21 Thu] |       |
+| The Christmas Chronicles: Part Two                          |     2020 |                  | [2025-12-13 Sat] |       |
+| A Castle for Christmas                                      |     2021 |                  | [2026-11-30 Mon] |       |
+| A Merry Christmas Wish                                      |     2022 |                  | [2026-11-30 Mon] |       |
+| Falling! for Christmas                                      |     2022 | [2024-12-17 Tue] | [2026-11-30 Mon] |     2 |
+| Haul Out the Holly                                          |     2022 |                  | [2024-12-17 Tue] |       |
+| Who Killed Santa? A Murderville Murder Mystery              |     2022 |                  | [2023-12-21 Thu] |       |
+| A Biltmore Christmas                                        |     2023 |                  | [2024-12-21 Sat] |       |
+| A Heidelberg Holiday                                        |     2023 |                  | [2024-12-22 Sun] |       |
+| A Merry Scottish Christmas                                  |     2023 |                  | [2024-12-21 Sat] |       |
+| A Paris Christmas Waltz                                     |     2023 |                  | [2024-12-23 Mon] |       |
+| A Sudden Case of Christmas                                  |     2023 |                  | [2026-11-25 Wed] |       |
+| Christmas Island                                            |     2023 |                  | [2024-12-21 Sat] |       |
+| Christmas in Notting Hill                                   |     2023 |                  | [2024-12-22 Sun] |       |
+| Family Switch                                               |     2023 |                  | [2023-12-21 Thu] |       |
+| Miracle in Bethlehem, PA                                    |     2023 |                  | [2024-12-22 Sun] |       |
+| Reporting for Christmas                                     |     2023 |                  | [2026-11-30 Mon] |       |
+| Christmas On The Ranch                                      |     2024 |                  | [2026-11-30 Mon] |       |
+| The Merry Gentlemen                                         |     2024 |                  | [2024-12-21 Sat] |       |
+| A Cherry Pie for Christmas                                  |     2025 |                  | [2026-11-30 Mon] |       |
+| My Secret Santa                                             |     2025 |                  | [2025-12-13 Sat] |       |
+| Guarding Stars                                              |     2026 |                  | [2026-11-30 Mon] |       |
+| In a Holidaze                                               |     2026 |                  | [2026-12-04 Fri] |       |
+|-------------------------------------------------------------+----------+------------------+------------------+-------|
+|                                                             |          |                  |                  |       |
