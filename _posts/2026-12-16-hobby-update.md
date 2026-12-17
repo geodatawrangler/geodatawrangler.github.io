@@ -5,13 +5,13 @@ date: 2026-12-16
 ---
 
 # Nerdy Hobby Update
-Recently a friend and I were able to put my "very nerdy hobby"* into practice. We spent a few hours on a Saturday thrifting, hitting four different stores. We both sorted one shelf of DVDs in each store.
+Recently a friend and I were able to put my "very nerdy hobby"† into practice. We spent a few hours on a Saturday thrifting, hitting four different stores. We both sorted one shelf of DVDs in each store.
 
 I really enjoyed my time.  We debated some details of sorting, pointed out good and bad movies we came across, and I was engaged in examining what was on that shelf. Usually, I can't stay focused on the titles for long when they are in no comprehensible order. I even found a childhood favorite movie that I needed for my collection. I really do love to sort things. It soothes my default anxious state.
 
 I will definitely pursue this hobby further. I hope to see you out there engaged in the good cause.
 
-* A Very Nerdy Hobby: find at: gemini://sdf.org/paulmccombs/gemlog/./new-hobby.gmi
+† [A Very Nerdy Hobby](https://geodatawrangler.lazym8.com/blog/2026/09/30/new-hobby)
 
 © 2026 Paul McCombs 
 This text is available under the Creative Commons Attribution-ShareAlike 4.0 License
