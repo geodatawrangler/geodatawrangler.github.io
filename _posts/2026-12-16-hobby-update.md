@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "TITLE"
+title: "Nerdy Hobby Update"
 date: 2026-12-16
 ---
 
-## Nerdy Hobby Update
+# Nerdy Hobby Update
 Recently a friend and I were able to put my "very nerdy hobby"* into practice. We spent a few hours on a Saturday thrifting, hitting four different stores. We both sorted one shelf of DVDs in each store.
 
 I really enjoyed my time.  We debated some details of sorting, pointed out good and bad movies we came across, and I was engaged in examining what was on that shelf. Usually, I can't stay focused on the titles for long when they are in no comprehensible order. I even found a childhood favorite movie that I needed for my collection. I really do love to sort things. It soothes my default anxious state.
